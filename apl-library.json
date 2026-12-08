@@ -1,0 +1,20 @@
+{
+  "name": "dbt_orchestra",
+  "package": "dbt-orchestra",
+  "version": "1.0.0",
+  "title": "مكتبة dbt_orchestra — مكتبة orchestra_dbt للغة APL للغة APL",
+  "description": "مكتبة orchestra_dbt للغة APL. كلمات عربية للغة APL تلف حزمة orchestra_dbt.",
+  "entry": "dbt_orchestra_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbt-orchestra"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dbt_orchestra"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dbt_orchestra"
+}
