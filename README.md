@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dbt_orchestra للغة APL
 
 مكتبة orchestra_dbt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `orchestra_dbt`.
